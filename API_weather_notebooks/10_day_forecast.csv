@@ -1,0 +1,11 @@
+date,high_temp_f,low_temp_f,avg_humidity,chance_of_rain,max_wind_mph,condition
+"Sunday, Sep 07",88.2,65.4,78,88,8.9,Patchy rain nearby
+"Monday, Sep 08",84.5,64.1,81,89,6.7,Moderate rain
+"Tuesday, Sep 09",86.6,66.4,78,88,9.2,Patchy rain nearby
+"Wednesday, Sep 10",88.0,65.1,78,89,8.1,Moderate rain
+"Thursday, Sep 11",83.8,65.4,86,88,6.0,Moderate rain
+"Friday, Sep 12",84.7,67.2,87,89,5.8,Patchy rain nearby
+"Saturday, Sep 13",77.3,66.5,87,85,2.5,Patchy rain nearby
+"Sunday, Sep 14",75.0,65.7,95,89,5.4,Patchy rain nearby
+"Monday, Sep 15",78.6,65.5,90,78,3.6,Patchy rain nearby
+"Tuesday, Sep 16",82.8,67.2,86,86,3.8,Patchy rain nearby
